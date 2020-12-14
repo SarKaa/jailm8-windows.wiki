@@ -13,3 +13,5 @@ The files jailm8.exe downloads need to be hosted somewhere, so I thought I could
 Contents:
 
 [project sandcastle](https://github.com/SarKaa/jailm8-windows/wiki/Project-Sandcastle)
+
+[Libimobiledevice](https://github.com/SarKaa/jailm8-windows/wiki/Libimobiledevice)
