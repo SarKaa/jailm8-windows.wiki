@@ -1,0 +1,46 @@
+#Libimobiledevice
+This is one of the few tools not compiled by me personally.
+
+It is downloaded from the pre-compiled .net versions from [here](https://github.com/libimobiledevice-win32/imobiledevice-net)
+
+# Commands available
+| Number in menu  | command | info |
+| --- | --- | ---|
+| 3. | iproxy | forward your devices local ssh server to a port on your computer |
+| 4. | name | check which devices are connected, outputs connected devices names |
+| 5. | id | see device udid |
+| 6. | info | outputs a long list of details regarding your device |
+| 7. | pair | idevicepair utility |
+| 8. | provision | ideviceprovision utility |
+| 9. | date | see device date |
+| 10. | debug | idevicedebug utility |
+| 11. | diy | download libimobiledevice to working directory |
+
+# Iproxy
+Iproxy is normally used for ssh-ing to an ssh device over usb. More info can be found [here](https://iphonedevwiki.net/index.php/SSH_Over_USB)
+
+In jailm8.exe, the iproxy command (3) asks you for the port on your iDevice (to forward from) and the port on your machine (to forward to).
+
+This then forwards the port. Regardless of whether a device is connected, the program returns "waiting for connection". This appears even if the forwarding has been successful, so don't worry if you see this. 
+
+If you have an ssh command installed, any one works, but the windows one is the official supported one (install it by running ```Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0``` in windows powershell). If it is installed, jailm8 will automatically open a second command prompt window that connects to the forwarded device, and it should ask you for your password. The default password for root is "alpine", so enter that if you are unsure of your password.
+
+To allow you to use other things with the forwarded port, the iproxy connection is kept on until jailm8 is closed, so the only way to exit iproxy is to close the app altogether.
+
+# Small libimobiledevice tools
+| Number in menu  | command | info |
+| --- | --- | ---|
+| 4. | name | check which devices are connected, outputs connected devices names |
+| 5. | id | see device udid |
+| 6. | info | outputs a long list of details regarding your device |
+| 9. | date | see device date |
+
+# Built in terminals
+Some of the tools require some extra options, so I have built in a small terminal prompt for each of the commands, namely "debug", "pair" and "provision".
+
+In these, just type in what would come after the command name in terminal:
+E.G: If the command is ```idevicepair <udid>``` , type in ```udid``` in the jailm8 prompt after selecting idevicepair in the menu.
+
+# DIY
+A lot of the tools have some odd complications that prevent them from being integrated seamlessly into jailm8, so I added a ```diy``` command that downloads the libimobiledevice folder to the working directory (where jailm8.exe is), so you can cd to it in command prompt and use the commands yourself. This gives you more freedom, and also lets you use all of the libimobiledevice tools.
+
