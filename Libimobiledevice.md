@@ -39,7 +39,7 @@ To allow you to use other things with the forwarded port, the iproxy connection 
 Some of the tools require some extra options, so I have built in a small terminal prompt for each of the commands, namely "debug", "pair" and "provision".
 
 In these, just type in what would come after the command name in terminal:
-E.G: If the command is ```idevicepair <udid>``` , type in ```udid``` in the jailm8 prompt after selecting idevicepair in the menu.
+E.G: If the command is ```idevicepair <udid>``` , only type in ```udid``` in the jailm8 prompt after selecting idevicepair in the menu.
 
 # DIY
 A lot of the tools have some odd complications that prevent them from being integrated seamlessly into jailm8, so I added a ```diy``` command that downloads the libimobiledevice folder to the working directory (where jailm8.exe is), so you can cd to it in command prompt and use the commands yourself. This gives you more freedom, and also lets you use all of the libimobiledevice tools.
