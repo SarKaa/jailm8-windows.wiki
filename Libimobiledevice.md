@@ -9,7 +9,7 @@ It is downloaded from the pre-compiled .net versions from [here](https://github.
 | 3. | iproxy | forward your devices local ssh server to a port on your computer |
 | 4. | name | check which devices are connected, outputs connected devices names |
 | 5. | id | see device udid |
-| 6. | info | outputs a long list of details regarding your device |
+| 6. | info | outputs a long list of details regarding your device. This will also dump the details to a text file with your device name to the working directory |
 | 7. | pair | idevicepair utility |
 | 8. | provision | ideviceprovision utility |
 | 9. | date | see device date |
