@@ -8,6 +8,7 @@ There are various different jailbreaking tools out there, but very few for windo
 * An iDevice
 * A USB cable
 * An active Wi-Fi connection
+It is recommended to put jailm8.exe in a separate folder before you start. This will keep jailm8 from cluttering your other folders.
 
 # Lets begin
 Contents:
