@@ -1,4 +1,4 @@
-#Libimobiledevice
+# Libimobiledevice
 This is one of the few tools not compiled by me personally.
 
 It is downloaded from the pre-compiled .net versions from [here](https://github.com/libimobiledevice-win32/imobiledevice-net)
@@ -34,6 +34,9 @@ To allow you to use other things with the forwarded port, the iproxy connection 
 | 5. | id | see device udid |
 | 6. | info | outputs a long list of details regarding your device |
 | 9. | date | see device date |
+
+# ideviceinfo
+This took a lot of time and effort to make, but the end product was something that worked and worked well. When you run this command, the details of your device are piped to ```more``` through batch. This allows you to scroll (down, not up). One problem this creates is the fact that when you press enter to go down a line, if you go too far, it will skip the dump screen. To work around this, you can use the space bar to skip entire pages instead of using the return key to do it line by line. After you scroll through the whole list, it will ask you if you want to dump these details to a text file. If you do, simply type ```Y``` or ```y```. If you do not want to dump it, type ```n``` or ```N```. (NOTE: typing anything apart from ```y``` or ```Y``` cancels the dump, so you can simply press enter instead of pressing ```n```)
 
 # Built in terminals
 Some of the tools require some extra options, so I have built in a small terminal prompt for each of the commands, namely "debug", "pair" and "provision".
