@@ -8,7 +8,7 @@ There are various different jailbreaking tools out there, but very few for windo
 * An iDevice
 * A USB cable
 * An active Wi-Fi connection
-* Itunes installed from apple, not Microsoft store (I am trying to isolate the idevice drivers from itunes, so you can use jailm8 without having to install itunes)
+* apple mobile device support (this is installed with itunes if you used the apple one and not the microsoft store one. If you d not have it, download [this](https://github.com/SarKaa/jailm8-windows/releases/download/0.9.5.5/amds64.zip) and run the installer.
 * You might need to follow the insstructions [here](https://github.com/SarKaa/jailm8-windows/wiki/Allowing-jailm8.exe-to-run) if windows flags jailm8.exe as a threat
 It is recommended to put jailm8.exe in a separate folder before you start. This will keep jailm8 from cluttering your other folders.
 
