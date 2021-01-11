@@ -1,0 +1,28 @@
+# App commands
+| 12. | clean | deletes downloaded resources |
+| 13. | support | Join my discord server for more support, or if you just wanna talk about jb |
+| 14. | exit | guess |
+| 15. | menu | Shows app menu |
+| 16. | help | shows help text |
+| 17. | color | shows available colour schemes for jailm8 |
+| 18. | update | updates downloaded resources from this repo |
+|  | version | prints current jailm8 version, latest jailm8 version and connected device's ios version if connected |
+|  | restart | restart's jailm8, this isn't that important a command so I didn't add a menu entry for this |
+|  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
+
+# menu
+This will check if you have the menu downloaded, and clear the screen. Then it will show you the menu.
+the menu resource is a clear indicator if you haven't run jailm8 before, so if your machine is offline, and you don't have the menu resource, jailm8 will lock you out, until you are connected to the internet.
+
+# colour
+First things first, I'm British, so I spell colour the right way, but because most people outside of the UK spell it wrong, I thought I'd make the command color. 
+This gives you a choice of some colour schemes/presets, you just type the number and it will restart jailm8 with the new colour scheme.
+
+# update
+This will delete and re-download all the resources you have already downloaded. This command is mostly for libimobiledevice and the menu, because the project sandcastle files aren't due to change much.
+
+# version
+This will output the current version, latest version (if you are connected to internet), and iOS version (if libimobiledevice is downloaded and a device is connected)
+
+# stats
+This will output a load of stats jailm8 has collected while startup (when starting up, jailm8 saves some details, like if internet is connected, or what the working directory is). It will also tell you the udid of connected devices (if any / if libimobiledevice is downloaded)
