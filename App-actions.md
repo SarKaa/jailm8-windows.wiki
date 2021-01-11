@@ -1,4 +1,6 @@
 # App commands
+| Number in menu  | command | info |
+| --- | --- | ---|
 | 12. | clean | deletes downloaded resources |
 | 13. | support | Join my discord server for more support, or if you just wanna talk about jb |
 | 14. | exit | guess |
