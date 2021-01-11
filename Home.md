@@ -18,4 +18,6 @@ Contents:
 
 [Libimobiledevice](https://github.com/SarKaa/jailm8-windows/wiki/Libimobiledevice)
 
+[App commands](https://github.com/SarKaa/jailm8-windows/wiki/App-actions)
+
 [backstory](https://github.com/SarKaa/jailm8-windows/wiki/Backstory)
