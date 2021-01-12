@@ -11,6 +11,7 @@
 |  | version | prints current jailm8 version, latest jailm8 version and connected device's ios version if connected |
 |  | restart | restart's jailm8, this isn't that important a command so I didn't add a menu entry for this |
 |  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
+|  | amds64 | triggers the Apple Mobile Device Support installer manually |
 
 # menu
 This will check if you have the menu downloaded, and clear the screen. Then it will show you the menu.
@@ -28,3 +29,6 @@ This will output the current version, latest version (if you are connected to in
 
 # stats
 This will output a load of stats jailm8 has collected while startup (when starting up, jailm8 saves some details, like if internet is connected, or what the working directory is). It will also tell you the udid of connected devices (if any / if libimobiledevice is downloaded)
+
+# Apple Mobile Device Support 64
+The libimobiledevice tools require usbmuxd functions, which is provided by an apple program called Apple Mobile Device Support 64. This is normally installed by iTunes, but if you don't have it, or have the wrong version, jailm8 will automatically ask you if you want to install it. If you want, you can install it manually, by running the command ```amds64```. This command can also be used to repair or remove Apple Mobile Device Support.
