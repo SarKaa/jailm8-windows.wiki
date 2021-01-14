@@ -1,13 +1,13 @@
 # App commands
 | Number in menu  | command | info |
 | --- | --- | ---|
-| 12. | clean | deletes downloaded resources |
 | 13. | support | Join my discord server for more support, or if you just wanna talk about jb |
 | 14. | exit | guess |
 | 15. | menu | Shows app menu |
 | 16. | help | shows help text |
 | 17. | color | shows available colour schemes for jailm8 |
 | 18. | update | updates downloaded resources from this repo |
+| 19. | clean | deletes downloaded resources |
 |  | version | prints current jailm8 version, latest jailm8 version and connected device's ios version if connected |
 |  | restart | restart's jailm8, this isn't that important a command so I didn't add a menu entry for this |
 |  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
