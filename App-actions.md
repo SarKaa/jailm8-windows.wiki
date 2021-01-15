@@ -12,6 +12,7 @@
 |  | restart | restart's jailm8, this isn't that important a command so I didn't add a menu entry for this |
 |  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
 |  | amds64 | triggers the Apple Mobile Device Support installer manually |
+|  | startup | allows you to set a command to be automatically run when starting jailm8 |
 
 # menu
 This will check if you have the menu downloaded, and clear the screen. Then it will show you the menu.
@@ -32,3 +33,6 @@ This will output a load of stats jailm8 has collected while startup (when starti
 
 # Apple Mobile Device Support 64
 The libimobiledevice tools require usbmuxd functions, which is provided by an apple program called Apple Mobile Device Support 64. This is normally installed by iTunes, but if you don't have it, or have the wrong version, jailm8 will automatically ask you if you want to install it. If you want, you can install it manually, by running the command ```amds64```. This command can also be used to repair or remove Apple Mobile Device Support.
+
+# startup
+When you run this command, you can set another command to be run when jailm8 is started. This is saved in resources, so it will be deleted when running the clean command. If there is already a startup command configured, jailm8 will ask if you if you want to reset it.
