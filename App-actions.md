@@ -13,6 +13,7 @@
 |  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
 |  | amds64 | triggers the Apple Mobile Device Support installer manually |
 |  | startup | allows you to set a command to be automatically run when starting jailm8 |
+|  | prefs | prints saved prefs (if any) |
 
 # menu
 This will check if you have the menu downloaded, and clear the screen. Then it will show you the menu.
