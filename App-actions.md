@@ -37,3 +37,6 @@ The libimobiledevice tools require usbmuxd functions, which is provided by an ap
 
 # startup
 When you run this command, you can set another command to be run when jailm8 is started. This is saved in resources, so it will be deleted when running the clean command. If there is already a startup command configured, jailm8 will ask if you if you want to reset it.
+
+# Control C
+Normally in cli apps, control c will quit the app. This happens in jailm8 too, but it also kills all child processes. It is recommended to use the ```exit``` command (```14``` in the menu) to exit properly. Control C will kill all processes Jailm8 has created, and this might lead to unwanted behaviour. This is only a feature for troubleshooting purposes, so only exit with control c if you are sure.
