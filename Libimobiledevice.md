@@ -19,8 +19,9 @@ NOTE: This will not be updated once installed, so it is recommended to install i
 | 8. | provision | ideviceprovision utility |
 | 9. | date | see device date |
 | 10. | debug | idevicedebug utility |
-| 11. | diy | download libimobiledevice to working directory |
+| 11. | installer | ideviceinstaller utility |
 | 12. | irecovery | recovery utilities |
+| 20. | diy | download libimobiledevice to working directory |
 
 # Iproxy
 Iproxy is normally used for ssh-ing to an ssh device over usb. More info can be found [here](https://iphonedevwiki.net/index.php/SSH_Over_USB)
@@ -56,3 +57,5 @@ This is another "built-in terminal", but it also allows you to use ideviceenterr
 # DIY
 A lot of the tools have some odd complications that prevent them from being integrated seamlessly into jailm8, so I added a ```diy``` command that downloads the libimobiledevice folder to the working directory (where jailm8.exe is), so you can cd to it in command prompt and use the commands yourself. This gives you more freedom, and also lets you use all of the libimobiledevice tools.
 
+# iDeviceinstaller
+This tool lets you view, backup, install and remove apps from your idevice. 
