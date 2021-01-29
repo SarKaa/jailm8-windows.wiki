@@ -58,4 +58,4 @@ This is another "built-in terminal", but it also allows you to use ideviceenterr
 A lot of the tools have some odd complications that prevent them from being integrated seamlessly into jailm8, so I added a ```diy``` command that downloads the libimobiledevice folder to the working directory (where jailm8.exe is), so you can cd to it in command prompt and use the commands yourself. This gives you more freedom, and also lets you use all of the libimobiledevice tools.
 
 # iDeviceinstaller
-This tool lets you view, backup, install and remove apps from your idevice. 
+This tool lets you view, backup, install and remove apps from your idevice. All output is piped to more, as a lot of ideviceinstaller's output is bigger than the normal terminal screen size. Simply use the space bar to move pages, and enter to move lines
