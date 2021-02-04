@@ -52,11 +52,15 @@ Some commands support sending one suboption, the ones with <suboption> written i
 # Examples
 To start jailm8 normlly:
 ```jailm8.exe```
+
 To start the idevicepair in built terminal:
 ```jailm8.exe pair```
+
 To list paired devices (by forwarding one suboption) :
 ```jailm8.exe pair list```
+
 To delete resources:
 ```jailm8.exe clean```
+
 To delete resources without asking for confirmation:
 ```jailm8 clean y```
