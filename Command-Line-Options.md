@@ -6,45 +6,45 @@ In version 0.9.8.9, jailm8 allows you to run specific actions from command promp
 
 OPTIONS:
 
-"android" - boot android with project sandcastle
+```android``` - boot android with project sandcastle
 
-"linux" - boot linux with project sandcastle
+```linux``` - boot linux with project sandcastle
 
-"iproxy" - forward any network ports from your idevice to your computer
+```iproxy``` - forward any network ports from your idevice to your computer
 
-"name" - show device name
+```name``` - show device name
 
-"id" - show connected devices UDID
+```id``` - show connected devices UDID
 
-"info" - print/dump a long list of device details
+```info``` - print/dump a long list of device details
 
-"help" - show this text
+```help``` - show this text
 
-"clean" - delete all resources
+```clean``` - delete all resources
 
-"pair <suboption>" - idevicepair utility
+```pair <suboption>``` - idevicepair utility
 
-"provision <suboption>" - ideviceprovision utility
+```provision <suboption>``` - ideviceprovision utility
 
-"installer <suboption>" - ideviceinstaller utility
+```installer <suboption>``` - ideviceinstaller utility
 
-"date" - show device date
+```date``` - show device date
 
-"debug <suboption>" - idevicedebug utility
+```debug <suboption>``` - idevicedebug utility
 
-"irecovery <suboption>" - recovery utilities
+```irecovery <suboption>``` - recovery utilities
 
-"support" - discord support server
+```support``` - discord support server
 
-"version" - prints jailm8 version
+```version``` - prints jailm8 version
 
-"update" - update downloaded resources
+```update``` - update downloaded resources
 
-"stats" - prints some useful stats jailm8 collects during startup
+```stats``` - prints some useful stats jailm8 collects during startup
 
-"amds64" - install, remove or repair Apple Mobile Device Support
+```amds64``` - install, remove or repair Apple Mobile Device Support
 
-"prefs" - show saved prefs
+```prefs``` - show saved prefs
 
 # Suboptions
 Some commands support sending one suboption, the ones with <suboption> written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively.
