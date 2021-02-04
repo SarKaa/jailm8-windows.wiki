@@ -24,4 +24,6 @@ Contents:
 
 [App commands](https://github.com/SarKaa/jailm8-windows/wiki/App-actions)
 
+[Command Line Interface](https://github.com/SarKaa/jailm8-windows/wiki/Command-Line-Options)
+
 [backstory](https://github.com/SarKaa/jailm8-windows/wiki/Backstory)
