@@ -47,7 +47,7 @@ OPTIONS:
 ```prefs``` - show saved prefs
 
 # Suboptions
-Some commands support sending one suboption, the ones with <suboption> written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively.
+Some commands support sending one suboption, the ones with ```<suboption>``` written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively.
 
 # Examples
 To start jailm8 normlly:
