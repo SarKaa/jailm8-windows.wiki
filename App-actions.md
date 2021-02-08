@@ -1,7 +1,6 @@
 # App commands
 | Number in menu  | command | info |
 | --- | --- | ---|
-| 13. | support | Join my discord server for more support, or if you just wanna talk about jb |
 | 14. | exit | guess |
 | 15. | menu | Shows app menu |
 | 16. | help | shows help text |
@@ -13,6 +12,7 @@
 |  | stats | prints a list of useful stats from the app itself, like how many resources have been saved |
 |  | amds64 | triggers the Apple Mobile Device Support installer manually |
 |  | startup | allows you to set a command to be automatically run when starting jailm8 |
+|  | support | Join my discord server for more support, or if you just wanna talk about jb |
 |  | prefs | prints saved prefs (if any) |
 
 # menu
