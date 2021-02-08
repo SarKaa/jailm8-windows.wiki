@@ -21,7 +21,7 @@ NOTE: This will not be updated once installed, so it is recommended to install i
 | 10. | debug | idevicedebug utility |
 | 11. | installer | ideviceinstaller utility |
 | 12. | irecovery | recovery utilities |
-| 20. | diy | download libimobiledevice to working directory |
+| 13. | diy | download libimobiledevice to working directory |
 
 # Iproxy
 Iproxy is normally used for ssh-ing to an ssh device over usb. More info can be found [here](https://iphonedevwiki.net/index.php/SSH_Over_USB)
