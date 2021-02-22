@@ -18,7 +18,6 @@ NOTE: This will not be updated once installed, so it is recommended to install i
 | 7. | pair | idevicepair utility |
 | 8. | provision | ideviceprovision utility |
 | 9. | date | see device date |
-| 10. | debug | idevicedebug utility |
 | 11. | installer | ideviceinstaller utility |
 | 12. | irecovery | recovery utilities |
 | 13. | diy | download libimobiledevice to working directory |
@@ -46,7 +45,7 @@ To allow you to use other things with the forwarded port, the iproxy connection 
 This took a lot of time and effort to make, but the end product was something that worked and worked well. When you run this command, the details of your device are piped to ```more``` through batch. This allows you to scroll (down, not up). One problem this creates is the fact that when you press enter to go down a line, if you go too far, it will skip the dump screen. To work around this, you can use the space bar to skip entire pages instead of using the return key to do it line by line. After you scroll through the whole list, it will ask you if you want to dump these details to a text file. If you do, simply type ```Y``` or ```y```. If you do not want to dump it, type ```n``` or ```N```. (NOTE: typing anything apart from ```y``` or ```Y``` cancels the dump, so you can simply press enter instead of pressing ```n```)
 
 # Built in terminals
-Some of the tools require some extra options, so I have built in a small terminal prompt for each of the commands, namely "debug", "pair", "irecovery" and "provision".
+Some of the tools require some extra options, so I have built in a small terminal prompt for each of the commands, namely "pair", "irecovery" and "provision".
 
 In these, just type in what would come after the command name in terminal:
 E.G: If the command is ```idevicepair <udid>``` , only type in ```udid``` in the jailm8 prompt after selecting idevicepair in the menu.
