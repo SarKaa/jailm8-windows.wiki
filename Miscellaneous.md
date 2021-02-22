@@ -21,4 +21,14 @@ Just extra stuff that are too small to have there own pages
 |                       | ` --no-baseband `                         | Skip checks and don't flash baseband |
 |                       |                                                           | Only use this for device without a baseband (eg. iPod touch or some Wi-Fi only iPads) |
 
+Should support the following restores:
+
+To 14.3 and above on A11 and A12
+
+To 14.0 and above on A10 and below (Note: A8X seems to be broken)
+
+(A12 support has not been tested, only A9, A10 and A11 have been tested)
+
+USE ON YOUR OWN RISK!
+
 Full documentation [here](https://github.com/opa334/futurerestore)
