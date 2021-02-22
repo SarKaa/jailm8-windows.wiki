@@ -1,0 +1,24 @@
+# Miscellaneous stuff
+Just extra stuff that are too small to have there own pages
+
+# Futurerestore
+| option (short) | option (long)                                      | description                                                                       |
+|----------------|------------------------------------------|-----------------------------------------------------------------------------------|
+|  ` -t `           | ` --apticket PATH	 `                    | Signing tickets used for restoring |
+|  ` -u `           | ` --update `                                    | Update instead of erase install (requires appropriate APTicket) |
+|                       |                                                           | DO NOT use this parameter, if you update from jailbroken firmware! |
+|  ` -w `           | ` --wait `                                        | Keep rebooting until ApNonce matches APTicket (ApNonce collision, unreliable) |
+|  ` -d `           | ` --debug `                                      | Show all code, use to save a log for debug testing |
+|  ` -e `           | ` --exit-recovery `                       | Exit recovery mode and quit |
+|                       | ` --use-pwndfu `                           | Restoring devices with Odysseus method. Device needs to be in pwned DFU mode already |
+|                       | ` --just-boot "-v" `                     | Tethered booting the device from pwned DFU mode. You can optionally set ` boot-args ` |
+|                       | ` --latest-sep `                             | Use latest signed SEP instead of manually specifying one (may cause bad restore) |
+|  ` -s `           | ` --sep PATH `                                 | SEP to be flashed |
+|  ` -m `           | ` --sep-manifest PATH `              | BuildManifest for requesting SEP ticket |
+|                       | ` --latest-baseband `                | Use latest signed baseband instead of manually specifying one (may cause bad restore) |
+|  ` -b `           | ` --baseband PATH	`                     | Baseband to be flashed |
+|  ` -p `           | ` --baseband-manifest PATH `  | BuildManifest for requesting baseband ticket |
+|                       | ` --no-baseband `                         | Skip checks and don't flash baseband |
+|                       |                                                           | Only use this for device without a baseband (eg. iPod touch or some Wi-Fi only iPads) |
+
+full documentation if [here](https://github.com/opa334/futurerestore)
