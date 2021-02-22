@@ -30,7 +30,7 @@ OPTIONS:
 
 ```date``` - show device date
 
-```debug <suboption>``` - idevicedebug utility
+```futurerestore``` - futurerestore utility
 
 ```irecovery <suboption>``` - recovery utilities
 
