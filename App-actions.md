@@ -14,6 +14,8 @@
 |  | startup | allows you to set a command to be automatically run when starting jailm8 |
 |  | support | Join my discord server for more support, or if you just wanna talk about jb |
 |  | prefs | prints saved prefs (if any) |
+|  | full restart | starts a new, nested instance of jailm8 |
+|  | clisetup | allows you to run jailm8 from anywhere |
 
 # menu
 This will check if you have the menu downloaded, and clear the screen. Then it will show you the menu.
@@ -38,5 +40,11 @@ The libimobiledevice tools require usbmuxd functions, which is provided by an ap
 # startup
 When you run this command, you can set another command to be run when jailm8 is started. This is saved in resources, so it will be deleted when running the clean command. If there is already a startup command configured, jailm8 will ask if you if you want to reset it.
 
+# Full restart
+As control c exits jailm8, running a nested version of it is strange. For this reason, the new intance of jailm8 started by this command will have control c disabled. It is only recommended to use a full restart in very specific scenarios, and it you shouldn't use it when running jailm8 from a separate command prompt window.
+
+# Clisetup
+Jailm8 requires you to run it from the directory it is saved in, so it can be a bit annoying, so I added clisetup. When you run this command, it will generate a file called "jailm8.bat". It will also open up an explorer window, in C:\WINDOWS\System32. All you have to do is copy the jailm8.bat file to this window. Jailm8 cannot do this itself, as it needs admin rights, which break jailm8. After you do this, it will mimic an installed app. You can open a command prompt window and simply type jailm8 to start jailm8, instead of having to cd to the directory first.
+
 # Control C
-Normally in cli apps, control c will quit the app. This happens in jailm8 too, but it also kills all child processes. It is recommended to use the ```exit``` command (```14``` in the menu) to exit properly. Control C will kill all processes Jailm8 has created, and this might lead to unwanted behaviour. This is only a feature for troubleshooting purposes, so only exit with control c if you are sure.
+Normally in cli apps, control c will quit the app. This happens in jailm8 too, but it is very erratic. It is not recommended to exit with control c.
