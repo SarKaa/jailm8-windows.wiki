@@ -21,4 +21,4 @@ Just extra stuff that are too small to have there own pages
 |                       | ` --no-baseband `                         | Skip checks and don't flash baseband |
 |                       |                                                           | Only use this for device without a baseband (eg. iPod touch or some Wi-Fi only iPads) |
 
-full documentation if [here](https://github.com/opa334/futurerestore)
+Full documentation [here](https://github.com/opa334/futurerestore)
