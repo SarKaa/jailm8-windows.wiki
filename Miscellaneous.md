@@ -32,3 +32,6 @@ To 14.0 and above on A10 and below (Note: A8X seems to be broken)
 USE ON YOUR OWN RISK!
 
 Full documentation [here](https://github.com/opa334/futurerestore)
+
+# Extra info
+All jailm8 files are stored in a hidden resources folder in the working directory. This folder will contain all the resources needed to run what you want. There is a misc folder for resources that consist of single files, or for things like preferences. 
