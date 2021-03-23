@@ -31,6 +31,8 @@ This then forwards the port. Regardless of whether a device is connected, the pr
 
 If you have an ssh command installed, any one works, but the windows one is the official supported one (install it by running ```Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0``` in windows powershell). If it is installed, jailm8 will automatically open a second command prompt window that connects to the forwarded device, and it should ask you for your password. The default password for root is "alpine", so enter that if you are unsure of your password.
 
+As well as connecting to the device, jailm8 will also automatically forward the computer's ssh port (22) to the idevice. If you also have an ssh server installed on your computer (at port 22), you can ssh back to your computer from your idevice, at ```<username>@localhost -p 2222``` while you are still connected to the ssh instance automatially opened by jailm8.
+
 To allow you to use other things with the forwarded port, the iproxy connection is kept on until jailm8 is closed, so the only way to exit iproxy is to close the app altogether.
 
 # Small libimobiledevice tools
