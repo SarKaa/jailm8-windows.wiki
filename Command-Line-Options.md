@@ -1,8 +1,8 @@
 # CLI interface
-In version 0.9.8.9, jailm8 allows you to run specific actions from command prompt, allowing you to run specific commands without needing to open the actual app
+In version 0.9.8.9, jailm8 allows you to run specific actions from command prompt, allowing you to run specific commands without needing to open the actual app.
 
 # Usage
-```Usage: "jailm8.exe <option> <sub-option>"```
+```Usage: "jailm8.exe <option> <sub-options>"```
 
 OPTIONS:
 
@@ -47,7 +47,7 @@ OPTIONS:
 ```prefs``` - show saved prefs
 
 # Suboptions
-Some commands support sending one suboption, the ones with ```<suboption>``` written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively.
+Some commands support sending suboptions, the ones with ```<suboptions>``` written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively. After version 0.9.9.4, jailm8 supports sending up to 7 suboptions (and one main option).
 
 # Examples
 To start jailm8 normlly:
