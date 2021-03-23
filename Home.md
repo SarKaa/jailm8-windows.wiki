@@ -26,6 +26,8 @@ Contents:
 
 [Command Line Interface](https://github.com/SarKaa/jailm8-windows/wiki/Command-Line-Options)
 
+[GUI Frontend](https://github.com/SarKaa/jailm8-windows/wiki/GUI-frontend)
+
 [Miscellaneous](https://github.com/SarKaa/jailm8-windows/wiki/Miscellaneous)
 
 [backstory](https://github.com/SarKaa/jailm8-windows/wiki/Backstory)
