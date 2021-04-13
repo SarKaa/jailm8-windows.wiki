@@ -15,3 +15,4 @@ The GUI is not the best written app, it has bugs and problems, and frankly, I do
 ## Known problems
 The app can crash if the backend outputs too large a string
 The pair list function (in the Pairing tools submenu) can sometimes show an empty box, I have no idea whats causing it, but it seems to happen in batch as well
+The GUI will bug out if you run a program needing Apple Mobile Device Support 64, and you don't have it installed. Please ensure you have it installed by checking the stats function. If you don't have it installed, you can use the AMDS function to install it.
