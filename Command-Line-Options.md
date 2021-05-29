@@ -28,6 +28,8 @@ OPTIONS:
 
 ```installer <suboption>``` - ideviceinstaller utility
 
+```diagnostics``` - idevicediagnostics utility
+
 ```date``` - show device date
 
 ```futurerestore``` - futurerestore utility
