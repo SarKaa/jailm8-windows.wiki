@@ -36,6 +36,10 @@ As well as connecting to the device, jailm8 will also automatically forward the 
 
 To allow you to use other things with the forwarded port, the iproxy connection is kept on until jailm8 is closed, so the only way to exit iproxy is to close the app altogether.
 
+If you are using iproxy from a command prompt, you can use it like this:
+
+```jailm8 iproxy <host-port> <device-port>```
+
 # Small libimobiledevice tools
 | Number in menu  | command | info |
 | --- | --- | ---|
