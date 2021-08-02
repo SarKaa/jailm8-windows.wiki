@@ -51,6 +51,8 @@ OPTIONS:
 # Suboptions
 Some commands support sending suboptions, the ones with ```<suboptions>``` written in them above. Some, namely amds64 and clean, allow you to bypass the confirmation screen when asking to start the Apple mobile device support installer or to delete resources respectively. After version 0.9.9.4, jailm8 supports sending up to 7 suboptions (and one main option).
 
+For a list of full suboptions, use the suboption `help`
+
 # Examples
 To start jailm8 normlly:
 ```jailm8.exe```
@@ -60,6 +62,9 @@ To start the idevicepair in built terminal:
 
 To list paired devices (by forwarding one suboption) :
 ```jailm8.exe pair list```
+
+To proxy port 22 on your iDevice to port 2222 on your computer :
+```jailm8.exe iproxy 2222 22```
 
 To delete resources:
 ```jailm8.exe clean```
