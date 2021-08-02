@@ -3,11 +3,9 @@ So included in the app are precompiled versions of project sandcastle, android a
 
 These files are downloaded from the repo, and saved to the resources folder (its hidden)
 
-To boot android with project sandcastle, open jailm8.exe and type either "1" or "android"
+To boot android with project sandcastle, open jailm8.exe and type either "1" or "android" (you need to have done some prior setup for this, check the project sandcastle tutorials for more details)
 
 To boot linux on project sandcastle, open jailm8.exe and type either "2" or "linux"
-
-NOTE: these two commands may appear to hang for a while on first launch, this is because the required files are being downloaded. 
 
 # Note
 For now, these are two seperate options. After checkra1n is released for windows, these two options will be merged into one ```psc``` option
