@@ -4,7 +4,7 @@ After jailm8 version 0.9.9.3, a gui was release (refined to a decent level by 0.
 
 To get started, download the latest version of the frontend from [here](https://github.com/SarKaa/jailm8-windows/releases)
 
-When you run it, if you don't have the backend downloaded, it will lock you out. It will ask you if you want to download it. If you click yes, it will (duh) and let you into the app. Please note that multiple instances of the backend can cause crashes (they are disabled from release 0.9.9.4 anyways).
+When you run it, if you don't have the backend downloaded, it will lock you out. It will ask you if you want to download it. If you click yes, it will (duh) and let you into the app.
 
 It is a simple tool bar, with drop down menus, and links to places if you need help. You can find the link to my discord support server, and find the docs (this thing your reading now) from the app. Most simple functions catch the output from the backend show the output as a text box. 
 
