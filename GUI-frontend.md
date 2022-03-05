@@ -4,9 +4,7 @@ After jailm8 version 0.9.9.3, a gui was release (refined to a decent level by 0.
 
 To get started, download the latest version of the frontend from [here](https://github.com/SarKaa/jailm8-windows/releases)
 
-It is a simple tool bar, with drop down menus, and links to places if you need help. You can find the link to my discord support server, and find the docs (this thing your reading now) from the app. Most simple functions catch the output from the backend show the output as a text box. 
-
-Some functions, like ID and stats show all the output in a single box. This looks neater and works better for its purpose. Some functions, however, show each line of the output in a separate text box. I only chose to do this for some functions as they have one line output, and it looks ugly if there's the downloading and done text. By showing it as separate text boxes, it also serves an extra purpose: to tell you when a download begins and ends.
+It is a simple tool bar, with drop down menus, and links to places if you need help. You can find the link to my discord support server, and find the docs (this thing your reading now) from the app. Most simple functions catch the output from the backend show the output in the app. 
 
 The GUI is not the best written app, it has bugs and problems, and frankly, I don't see why you can't use the cli version of the app, although it is much easier to just click a button than to type a command. Either way, this is very early in beta, so be prepared for a lot more bugs than the cli.
 
