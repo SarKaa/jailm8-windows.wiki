@@ -1,12 +1,12 @@
 # Libimobiledevice
-This is one of the few tools not compiled by me personally.
+Previous versions of jailm8 used pre-compiled binaries for libimobiledevice tools, but these are no longer kept up to date. There was this [fork](https://github.com/L1ghtmann/libimobiledevice) that had a workflow for compiling the latest versions of libimobiledevice from the original [repo](https://github.com/libimobiledevice/libimobiledevice). 
 
-It is downloaded from the pre-compiled .net versions from [here](https://github.com/libimobiledevice-win32/imobiledevice-net)
+This was perfect for what I needed, except for the fact that it released the package as a tar.xz file - a format that cannot be extracted natively on windows. I forked the libimobiledevicerepo myself and tweaked the workflow to better fit jailm8's requirements. This fork of the fork can be found [here](https://github.com/SarKaa/libimobiledevice]. This new source for libimobiledevcice also brought some other benefits, like fixing the idevicepair list function in the GUI, and added features like idevicedevmodectl and idevicesetlocation utilities.
 
 # Apple Mobile Device Support
-Libimobiledevice uses functions normally provided by usbmuxd. This is a daemon for linux, and instead of porting it to windows, libimobiledevice uses Apple's own tool that provides the same functionality. Normally, Apple Mobile Device Support is installed with iTunes, but I understand not everyone has iTunes installed, or wants to install it. For that reason, I have extracted the .msi installed for Apple Mobile Device Support from the itunes setup.exe (it is a simple cab file). Jailm8 now checks if you have it installed when downloading libimobiledevice, and if you don't have it, jailm8 will ask you if you want to install it. If you say no, libimobiledevice is disabled. If you say yes, it will download the .msi file (in resources) and run it. After installing it, libimobiledevice should work perfectly.
+Libimobiledevice uses functions normally provided by usbmuxd. This is a daemon for linux, and instead of porting it to windows, libimobiledevice uses Apple's own tool that provides the same functionality. Normally, Apple Mobile Device Support is installed with iTunes, but I understand not everyone has iTunes installed, or wants to install it. For that reason, Jailm8 gives you the option to download the iTunes installer and extract the Apple Mobile Device Support 64 installer. The same can be done to install iTunes as a whole or just Apple Software Update too. Jailm8 now checks if you have it installed when downloading libimobiledevice, and if you don't have it, jailm8 will ask you if you want to install it. If you say no, libimobiledevice is disabled. If you say yes, it will download the .msi file (in resources) and run it. After installing it, libimobiledevice should work perfectly.
 
-NOTE: This will not be updated once installed, so it is recommended to install iTunes fully, and keep it updated.
+NOTE: This will not be updated once installed unless you install itunes as a whole, so that is the recommended way to go.
 
 # Commands available
 | Number in menu  | command | info |
