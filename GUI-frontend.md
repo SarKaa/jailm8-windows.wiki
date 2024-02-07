@@ -4,9 +4,9 @@ After jailm8 version 0.9.9.3, a gui was release (refined to a decent level by 0.
 
 To get started, download the latest version of the frontend from [here](https://github.com/SarKaa/jailm8-windows/releases)
 
-It is a simple tool bar, with drop down menus, and links to places if you need help. You can find the link to my discord support server, and find the docs (this thing your reading now) from the app. Most simple functions catch the output from the backend show the output in the app. 
+It is a fairly simple GUI, with drop down menus, and links to places if you need help. You can find the link to my discord support server, and find the docs (this thing your reading now) from the app. Most simple functions catch the output from the backend show the output in the app, either in the main window or a scrollable box. You don't need to download the CLI, as the GUI will extract it when run.
 
-The GUI is not the best written app, it has bugs and problems, and frankly, I don't see why you can't use the cli version of the app, although it is much easier to just click a button than to type a command. Either way, this is very early in beta, so be prepared for a lot more bugs than the cli.
+The GUI is now the recommended way of using jailm8, simply due to it's ease of use. There were plans to completely incorporate the CLI into the GUI for one unified app, but it's unlikely given I'm probably not going to be working on this much in the future. 
 
 ## Known problems
 The app can crash if the backend outputs too large a string (either if a line has more than 256 characters, or if the entire output has more than 1026 characters)
